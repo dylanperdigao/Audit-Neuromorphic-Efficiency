@@ -1,0 +1,11 @@
+\begin{tabular}{llllllllll}
+\toprule
+ & Speck time/sample (s) & Speck chip wait (s) & GPU latency, batch 1 (ms) & GPU time/sample, training batch (ms) & CPU latency (ms) & Speck output spikes/sample & GPU output spikes/sample & GPU spikes/sample, all layers & GPU synops/sample \\
+Dataset &  &  &  &  &  &  &  &  &  \\
+\midrule
+N-Caltech101 & 3.39 $\pm$ 0.44 & 2.60 $\pm$ 0.43 & 25.38 $\pm$ 0.68 & 0.453 $\pm$ 0.017 & 101.3 $\pm$ 0.1 & 344.8 $\pm$ 219.8 & 365.2 $\pm$ 251.4 & 302,904 $\pm$ 109,166 & 110,184,425 $\pm$ 28,154,152 \\
+DVSGesture & 9.14 $\pm$ 0.24 & 6.94 $\pm$ 0.10 & 58.89 $\pm$ 0.25 & 1.175 $\pm$ 0.011 & 237.0 $\pm$ 0.5 & 128.5 $\pm$ 76.7 & 76.3 $\pm$ 48.3 & 176,224 $\pm$ 88,035 & 79,203,700 $\pm$ 33,483,621 \\
+N-MNIST & 1.54 $\pm$ 0.20 & 0.63 $\pm$ 0.20 & 20.48 $\pm$ 0.85 & 0.112 $\pm$ 0.000 & 79.8 $\pm$ 0.1 & 84.9 $\pm$ 35.3 & 88.2 $\pm$ 32.3 & 153,938 $\pm$ 113,762 & 34,752,125 $\pm$ 22,876,753 \\
+Poker-DVS & 1.25 $\pm$ 0.25 & 0.35 $\pm$ 0.25 & 12.94 $\pm$ 0.08 & — & 58.2 $\pm$ 0.1 & 27.5 $\pm$ 26.4 & 23.3 $\pm$ 21.6 & 39,448 $\pm$ 24,627 & 11,138,660 $\pm$ 11,143,173 \\
+\bottomrule
+\end{tabular}

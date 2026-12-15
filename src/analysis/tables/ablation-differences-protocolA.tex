@@ -1,0 +1,54 @@
+\begin{tabular}{lllrrrrrl}
+\toprule
+dataset & hw & comparison & acc_a & acc_b & diff_pp & ci_lo_pp & ci_hi_pp & favours \\
+\midrule
+N-Caltech101 & CPU & THR -> LR+THR @ E=10 & 53.96 & 53.73 & -0.23 & -4.90 & 4.44 & n.s. \\
+N-Caltech101 & CPU & THR -> LR+THR @ E=100 & 56.60 & 56.72 & 0.11 & -4.53 & 4.76 & n.s. \\
+N-Caltech101 & CPU & E=10 -> E=100 @ THR & 53.96 & 56.60 & 2.64 & -2.03 & 7.29 & n.s. \\
+N-Caltech101 & CPU & E=10 -> E=100 @ LR+THR & 53.73 & 56.72 & 2.99 & -1.68 & 7.63 & n.s. \\
+N-Caltech101 & GPU & THR -> LR+THR @ E=10 & 53.96 & 53.73 & -0.23 & -4.90 & 4.44 & n.s. \\
+N-Caltech101 & GPU & THR -> LR+THR @ E=100 & 56.60 & 56.83 & 0.23 & -4.41 & 4.87 & n.s. \\
+N-Caltech101 & GPU & E=10 -> E=100 @ THR & 53.96 & 56.60 & 2.64 & -2.03 & 7.29 & n.s. \\
+N-Caltech101 & GPU & E=10 -> E=100 @ LR+THR & 53.73 & 56.83 & 3.10 & -1.57 & 7.75 & n.s. \\
+N-Caltech101 & SPECK & THR -> LR+THR @ E=10 & 53.43 & 53.30 & -0.14 & -4.79 & 4.56 & n.s. \\
+N-Caltech101 & SPECK & THR -> LR+THR @ E=100 & 53.87 & 55.91 & 2.04 & -2.60 & 6.72 & n.s. \\
+N-Caltech101 & SPECK & E=10 -> E=100 @ THR & 53.43 & 53.87 & 0.44 & -4.22 & 5.13 & n.s. \\
+N-Caltech101 & SPECK & E=10 -> E=100 @ LR+THR & 53.30 & 55.91 & 2.62 & -2.03 & 7.30 & n.s. \\
+DVSGesture & CPU & THR -> LR+THR @ E=10 & 83.71 & 84.85 & 1.14 & -5.11 & 7.38 & n.s. \\
+DVSGesture & CPU & THR -> LR+THR @ E=100 & 89.02 & 89.39 & 0.38 & -4.99 & 5.76 & n.s. \\
+DVSGesture & CPU & E=10 -> E=100 @ THR & 83.71 & 89.02 & 5.30 & -0.58 & 11.20 & n.s. \\
+DVSGesture & CPU & E=10 -> E=100 @ LR+THR & 84.85 & 89.39 & 4.55 & -1.21 & 10.31 & n.s. \\
+DVSGesture & GPU & THR -> LR+THR @ E=10 & 83.71 & 84.85 & 1.14 & -5.11 & 7.38 & n.s. \\
+DVSGesture & GPU & THR -> LR+THR @ E=100 & 89.02 & 89.39 & 0.38 & -4.99 & 5.76 & n.s. \\
+DVSGesture & GPU & E=10 -> E=100 @ THR & 83.71 & 89.02 & 5.30 & -0.58 & 11.20 & n.s. \\
+DVSGesture & GPU & E=10 -> E=100 @ LR+THR & 84.85 & 89.39 & 4.55 & -1.21 & 10.31 & n.s. \\
+DVSGesture & SPECK & THR -> LR+THR @ E=10 & 77.65 & 80.68 & 3.03 & -3.91 & 9.94 & n.s. \\
+DVSGesture & SPECK & THR -> LR+THR @ E=100 & 68.86 & 85.68 & 16.82 & 9.57 & 23.58 & LR+THR | E=100 \\
+DVSGesture & SPECK & E=10 -> E=100 @ THR & 77.65 & 68.86 & -8.79 & -16.14 & -1.16 & THR | E=10 \\
+DVSGesture & SPECK & E=10 -> E=100 @ LR+THR & 80.68 & 85.68 & 5.00 & -1.49 & 11.31 & n.s. \\
+N-MNIST & CPU & THR -> LR+THR @ E=10 & 98.30 & 98.30 & 0.00 & -1.19 & 1.19 & n.s. \\
+N-MNIST & CPU & THR -> LR+THR @ E=100 & 98.80 & 98.80 & 0.00 & -1.02 & 1.02 & n.s. \\
+N-MNIST & CPU & E=10 -> E=100 @ THR & 98.30 & 98.80 & 0.50 & -0.59 & 1.63 & n.s. \\
+N-MNIST & CPU & E=10 -> E=100 @ LR+THR & 98.30 & 98.80 & 0.50 & -0.59 & 1.63 & n.s. \\
+N-MNIST & GPU & THR -> LR+THR @ E=10 & 98.40 & 98.54 & 0.14 & -0.20 & 0.48 & n.s. \\
+N-MNIST & GPU & THR -> LR+THR @ E=100 & 99.21 & 99.16 & -0.05 & -0.30 & 0.20 & n.s. \\
+N-MNIST & GPU & E=10 -> E=100 @ THR & 98.40 & 99.21 & 0.81 & 0.51 & 1.12 & THR | E=100 \\
+N-MNIST & GPU & E=10 -> E=100 @ LR+THR & 98.54 & 99.16 & 0.62 & 0.33 & 0.92 & LR+THR | E=100 \\
+N-MNIST & SPECK & THR -> LR+THR @ E=10 & 94.56 & 97.53 & 2.97 & 2.43 & 3.51 & LR+THR | E=10 \\
+N-MNIST & SPECK & THR -> LR+THR @ E=100 & 98.31 & 86.46 & -11.85 & -12.57 & -11.14 & THR | E=100 \\
+N-MNIST & SPECK & E=10 -> E=100 @ THR & 94.56 & 98.31 & 3.75 & 3.24 & 4.27 & THR | E=100 \\
+N-MNIST & SPECK & E=10 -> E=100 @ LR+THR & 97.53 & 86.46 & -11.07 & -11.81 & -10.34 & LR+THR | E=10 \\
+Poker-DVS & CPU & THR -> LR+THR @ E=10 & 95.00 & 95.00 & 0.00 & -19.06 & 19.06 & n.s. \\
+Poker-DVS & CPU & THR -> LR+THR @ E=100 & 100.00 & 100.00 & 0.00 & -16.11 & 16.11 & n.s. \\
+Poker-DVS & CPU & E=10 -> E=100 @ THR & 95.00 & 100.00 & 5.00 & -11.63 & 23.61 & n.s. \\
+Poker-DVS & CPU & E=10 -> E=100 @ LR+THR & 95.00 & 100.00 & 5.00 & -11.63 & 23.61 & n.s. \\
+Poker-DVS & GPU & THR -> LR+THR @ E=10 & 95.00 & 95.00 & 0.00 & -19.06 & 19.06 & n.s. \\
+Poker-DVS & GPU & THR -> LR+THR @ E=100 & 100.00 & 100.00 & 0.00 & -16.11 & 16.11 & n.s. \\
+Poker-DVS & GPU & E=10 -> E=100 @ THR & 95.00 & 100.00 & 5.00 & -11.63 & 23.61 & n.s. \\
+Poker-DVS & GPU & E=10 -> E=100 @ LR+THR & 95.00 & 100.00 & 5.00 & -11.63 & 23.61 & n.s. \\
+Poker-DVS & SPECK & THR -> LR+THR @ E=10 & 100.00 & 93.00 & -7.00 & -23.61 & 11.63 & n.s. \\
+Poker-DVS & SPECK & THR -> LR+THR @ E=100 & 92.00 & 100.00 & 8.00 & -7.65 & 30.10 & n.s. \\
+Poker-DVS & SPECK & E=10 -> E=100 @ THR & 100.00 & 92.00 & -8.00 & -30.10 & 7.65 & n.s. \\
+Poker-DVS & SPECK & E=10 -> E=100 @ LR+THR & 93.00 & 100.00 & 7.00 & -11.63 & 23.61 & n.s. \\
+\bottomrule
+\end{tabular}

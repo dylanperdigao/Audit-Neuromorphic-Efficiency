@@ -1,0 +1,67 @@
+{
+ "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+ "CUDA_VISIBLE_DEVICES": "0",
+ "torch": "2.1.0+cu121",
+ "cuda_available": true,
+ "all_gpus_nvml": [
+  {
+   "nvml_index": 0,
+   "name": "NVIDIA RTX A6000",
+   "uuid": "GPU-aef9f462-fe90-3b70-e5ac-907b2fc595bd",
+   "compute_mode": "EXCLUSIVE_PROCESS",
+   "running_processes": 0
+  },
+  {
+   "nvml_index": 1,
+   "name": "NVIDIA RTX A6000",
+   "uuid": "GPU-e43910df-dd5c-7199-3f2e-27b3bfa032e6",
+   "compute_mode": "DEFAULT",
+   "running_processes": 1
+  },
+  {
+   "nvml_index": 2,
+   "name": "NVIDIA L40S",
+   "uuid": "GPU-c6740af8-62cb-4390-1fae-85fcfc01839f",
+   "compute_mode": "DEFAULT",
+   "running_processes": 8
+  },
+  {
+   "nvml_index": 3,
+   "name": "NVIDIA RTX A6000",
+   "uuid": "GPU-5a33536a-a2f8-68e1-4295-6d3e77519650",
+   "compute_mode": "EXCLUSIVE_PROCESS",
+   "running_processes": 1
+  }
+ ],
+ "gpus": [
+  {
+   "torch_device": "cuda:0",
+   "nvml_index": 0,
+   "matched_by": "CUDA_VISIBLE_DEVICES index (PCI order)",
+   "name": "NVIDIA RTX A6000",
+   "pci_bus_id": "00000000:17:00.0",
+   "virtualization": "NONE (bare metal)",
+   "compute_mode": "EXCLUSIVE_PROCESS",
+   "persistence_mode": 1,
+   "power_draw_w": 22.438,
+   "power_limit_w": 300.0,
+   "pstate": 8,
+   "sm_clock_mhz": 210,
+   "min_supported_sm_clock_mhz": 210,
+   "running_processes": 0,
+   "energy_counter": "ok",
+   "idle_w": 73.28,
+   "load_w": 294.9,
+   "responds_to_load": true,
+   "this_process_on_measured_gpu": true
+  }
+ ],
+ "driver": "580.126.09",
+ "cpu_rapl_domains": [
+  "intel-rapl:0",
+  "intel-rapl:0:0",
+  "intel-rapl:1",
+  "intel-rapl:1:0"
+ ],
+ "rapl_readable": false
+}
